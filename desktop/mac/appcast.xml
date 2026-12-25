@@ -1,0 +1,16 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>MytView Desktop</title>
+        <item>
+            <title>0.4.14</title>
+            <pubDate>Fri, 25 Dec 2026 22:31:09 +0100</pubDate>
+            <link>https://mytview.com</link>
+            <sparkle:version>0.4.14</sparkle:version>
+            <sparkle:shortVersionString>0.4.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.5</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/mytview/mytview-server/releases/download/v0.4.14/MytView-Desktop-0.4.14.dmg" length="76959935" type="application/octet-stream" sparkle:edSignature="ZoUG8OJ/IoinMwq5rD5LljOjRNPmwMYJt2Jzum3mNWWDl6J5mdFdhDTlYHbaLqycCQKGpSlbuL2p0rIH8kQOCw=="/>
+        </item>
+    </channel>
+</rss>
