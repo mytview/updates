@@ -3,18 +3,19 @@
     <channel>
         <title>MytView Desktop</title>
         <item>
-            <title>0.4.17</title>
-            <pubDate>Tue, 29 Dec 2026 20:27:10 +0100</pubDate>
+            <title>0.4.18</title>
+            <pubDate>Thu, 31 Dec 2026 13:38:21 +0100</pubDate>
             <link>https://mytview.com</link>
-            <sparkle:version>0.4.17</sparkle:version>
-            <sparkle:shortVersionString>0.4.17</sparkle:shortVersionString>
+            <sparkle:version>0.4.18</sparkle:version>
+            <sparkle:shortVersionString>0.4.18</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.5</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/mytview/mytview-server/releases/download/v0.4.17/MytView-Desktop-0.4.17.dmg" length="78014832" type="application/octet-stream" sparkle:edSignature="CGpU3CNgCoxLzpxKJc8eatT+npaIMPFYcpdvSqQQt8YGAouav/KPBlRo89d9DJdJQp+xu5hx00f7mLQ3FiIBCw=="/>
+            <enclosure url="https://github.com/mytview/mytview-server/releases/download/v0.4.18/MytView-Desktop-0.4.18.dmg" length="78035951" type="application/octet-stream" sparkle:edSignature="ebbkZYMIuzEc4ARDthN+JwBYUYuT9l5M6ZC53FSNUVW9c0UkqzXhYNdjAUMz7E1SPQHRrBGygQYvw/X8FU+4Ag=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/mytview/mytview-server/releases/download/v0.4.17/MytView.Desktop0.4.17-0.4.16.delta" sparkle:deltaFrom="0.4.16" length="704642" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8R5/SlEbo845hQcdWJvsYt+cfPruaKTM44bgVm1YnsagePLdBgtg9F1sPkST0FXC6P56G8G/bgESS9sTY7P2Dw=="/>
-                <enclosure url="https://github.com/mytview/mytview-server/releases/download/v0.4.17/MytView.Desktop0.4.17-0.4.15.delta" sparkle:deltaFrom="0.4.15" length="768218" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LhMFlRAKKfkAd+mys0aZyT86muGRDYmAo9ZFmLWBzk2TWfsiHPrjOXhssWpVF+hJjWgIscT5CeewrMDZEKLPAw=="/>
-                <enclosure url="https://github.com/mytview/mytview-server/releases/download/v0.4.17/MytView.Desktop0.4.17-0.4.14.delta" sparkle:deltaFrom="0.4.14" length="775166" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KotY6Z4yQ/W86kpnI04vxhz2OYe7NQz9WwaFlIErBQmqEWKsq4eiDNpl2SzdoXo+ogESSzUrPR+oriyaS6CABg=="/>
+                <enclosure url="https://github.com/mytview/mytview-server/releases/download/v0.4.18/MytView.Desktop0.4.18-0.4.17.delta" sparkle:deltaFrom="0.4.17" length="990882" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="L9tKqCCZ/CXeSBPlgb9alI8ularW6sCjQso6hV0x4VRgHH7E12LIgXuZlAS2A+W+Hk7Nb4DLkQf/j2+n5UulCQ=="/>
+                <enclosure url="https://github.com/mytview/mytview-server/releases/download/v0.4.18/MytView.Desktop0.4.18-0.4.16.delta" sparkle:deltaFrom="0.4.16" length="991046" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fW9uzfRLyH3Thf8AGKhLo3fu0ReGD1AP55AzqT0UR5nnE9vLHFCilRy/w555XK33D7trGA2SjDl5AVloJjSXAA=="/>
+                <enclosure url="https://github.com/mytview/mytview-server/releases/download/v0.4.18/MytView.Desktop0.4.18-0.4.15.delta" sparkle:deltaFrom="0.4.15" length="1055598" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9WDeaDzuWVQbD13Q8dq91J53xLkwd6S4Lfu53Gi0Ab9z4HcGMLXp3l+cjGPeJpYaDcN7ACz3kJWO7DC3hDv+Bw=="/>
+                <enclosure url="https://github.com/mytview/mytview-server/releases/download/v0.4.18/MytView.Desktop0.4.18-0.4.14.delta" sparkle:deltaFrom="0.4.14" length="1062198" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wYulfo77jwNSUfI4klE7+ys/nmjvTqpBRX8FvJyUaVZRtvU84nr2YKfPWnDB4NtOU5/qwcXh6Ai/biF58xVCDA=="/>
             </sparkle:deltas>
         </item>
     </channel>
